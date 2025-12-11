@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+    <!-- <script src="lib/aframe.min.js"></script> -->
+</head>
+<body>
+    <!-- Creating Scence -->
+    <a-scene>
+        <!-- Asset Management System -->
+        <a-assets>
+            <!-- <img src="images/pexels-clickerhappy-3768.jpg" id="sky" alt=""> -->
+            <img src="pexels-jan-van-der-wolf-11680885-17012266.jpg" id="floor" alt="">
+        </a-assets>
+
+        <!-- Camera -->
+        <!-- Average Adult Eye Level -->
+        <a-entity position="0 1.5 5">
+            <a-camera user-height="1.6"></a-camera>
+        </a-entity>
+
+        <!-- Sky -->
+        <a-sky
+            color="#87CEEB"
+        ></a-sky>
+
+        <!-- Ground -->
+        <a-plane
+            src="pexels-jan-van-der-wolf-11680885-17012266.jpg"
+            rotation="-90 0 0"
+            scale="10 10 1"
+            shader="flat"
+        ></a-plane>
+
+        <!-- Table -->
+        <a-box
+            color="#8B4513"
+            depth="3"
+            height="0.1"
+            width="3"
+            position="0 1.5 0"
+            scale="1 1 1"
+        ></a-box>
+
+        <!-- Table Legs -->
+        <a-box
+            color="#8B4513"
+            depth="0.1"
+            height="1.8"
+            width="0.1"
+            position="-1 0.5 -1"
+        ></a-box>
+
+        <a-box
+            color="#8B4513"
+            depth="0.1"
+            height="1.8"
+            width="0.1"
+            position="1 0.5 -1"
+        ></a-box>
+
+        <a-box
+            color="#8B4513"
+            depth="0.1"
+            height="1.8"
+            width="0.1"
+            position="-1 0.5 1"
+        ></a-box>
+
+        <a-box
+            color="#8B4513"
+            depth="0.1"
+            height="1.8"
+            width="0.1"
+            position="1 0.5 1"
+        ></a-box>
+
+        <!-- Chairs -->
+        <!-- Chair 1 -->
+        <a-entity position="-3 0 0.5" rotation="0 90 0">
+            <a-box color="#D2B48C" width="1.2" depth="0.05" position="0 2 0"></a-box>
+
+            <a-box color="#8B6C42" width="1.2" depth="0.05" position="0 1.5 0.5" rotation="-90 0 0"></a-box>
+
+            <a-box color="#8B6C42" width="0.05" height="1" depth="0.07" position="-0.5 1 0"></a-box>
+
+            <a-box color="#8B6C42" width="0.05" height="1" depth="0.07" position="0.5 1 0"></a-box>
+
+            <a-box color="#8B6C42" width="0.05" height="1" depth="0.07" position="-0.5 1 0.9"></a-box>
+
+            <a-box color="#8B6C42" width="0.05" height="1" depth="0.07" position="0.5 1 0.9"></a-box>
+        </a-entity>
+
+
+        <a-entity position="3 0 0.5" rotation="0 -90 0">
+            <a-box color="#D2B48C" width="1.2" depth="0.05" position="0 2 0"></a-box>
+
+            <a-box color="#8B6C42" width="1.2" depth="0.05" position="0 1.5 0.5" rotation="-90 0 0"></a-box>
+
+            <a-box color="#8B6C42" width="0.05" height="1" depth="0.07" position="-0.5 1 0"></a-box>
+
+            <a-box color="#8B6C42" width="0.05" height="1" depth="0.07" position="0.5 1 0"></a-box>
+
+            <a-box color="#8B6C42" width="0.05" height="1" depth="0.07" position="-0.5 1 0.9"></a-box>
+
+            <a-box color="#8B6C42" width="0.05" height="1" depth="0.07" position="0.5 1 0.9"></a-box>
+        </a-entity>
+
+        <!-- Milo Tin -->
+        <a-cylinder
+            color="#007700"
+            radius="0.2"
+            height="0.4"
+            position="0 1.7 0"
+            open-ended="true"
+            side="double"
+        ></a-cylinder>
+
+        <!-- Milo Lid -->
+        <a-circle
+            color="#ffffff"
+            radius="0.2"
+            position="0 1.9 0"
+            rotation="-90 0 0"
+        ></a-circle>
+
+        <!-- Milk Tin -->
+        <a-cylinder
+            color="#ffffff"
+            radius="0.1"
+            height="0.2"
+            position="0.4 1.7 0.2"
+            open-ended="false"
+            side="double"
+        ></a-cylinder>
+
+        <!-- Cups -->
+        <!-- Cup 1 -->
+        <a-entity position="-0.01 1.9 1.3">
+            <a-cylinder radius="0.12" height="0.25" color="grey" open-ended="true" side="double"></a-cylinder>
+    
+            <!-- Handle -->
+            <a-torus radius="0.12" radius-tubular="0.011" rotation="0 0 90" color="grey" position="-0.2 0 0.01"></a-torus>
+        </a-entity>
+    
+        <!-- Cup 2 -->
+        <a-entity position="0.5 1.9 1.3" rotation="0 -180 0">
+            <a-cylinder radius="0.12" height="0.25" color="grey" open-ended="true" side="double"></a-cylinder>
+    
+            <!-- Handle -->
+            <a-torus radius="0.12" radius-tubular="0.011" rotation="0 0 90" color="grey" position="-0.2 0 0.01"></a-torus>
+        </a-entity>
+    </a-scene>
+</body>
+</html>
